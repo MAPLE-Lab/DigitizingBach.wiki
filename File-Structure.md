@@ -10,3 +10,16 @@ The CSS and JS files are split into pieces purely for organization.
 * **tempoplot** - Tempo plot on the bottom right, placement for the HTML canvas drawings, etc
 * **screen_370** - Removes performer/editor caption on really small screens.
 * **screen_550** - Mobile-version styling!
+
+## Javascript
+1. Initial Setup
+⋅⋅* **I-pre**
+⋅⋅* **I**
+2. Data Injection
+⋅⋅* **II-Pieces**
+⋅⋅* **II-Scores**
+3. Controls and Functionality
+⋅⋅* **III**
+4. Final Settings
+⋅⋅* **IV-Hotkeys**
+⋅⋅* **IV-Init**
