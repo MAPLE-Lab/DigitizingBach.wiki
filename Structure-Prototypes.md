@@ -11,7 +11,7 @@ Score Images: `function scoreFile(composer, piece, form, number, chroma, chromat
 Performer and Editor Data: `function audioFile(OnOff, composer, piece, PerfvsEdit, performer, note, palmerData, data, attackRate, form, chroma, key, instrument, volume, position)`
 
 Scatterplot Data: `function scatterPoint(composer, piece, form, chroma, chromanote, key, aRate, pHeight)`
-
+***
 ### Score Images
 This prototype's purpose is to create HTML img tags, and create the Tempo and Attack Axis.
 
@@ -39,5 +39,23 @@ Builds naming system of the form "Bach_WTC1_Tureck_Prelude_11_Minor". This is us
 Creates the actual button and assigns it it's default classes in it's specified 'spot'.
 
 **this.dataInitialize**
-Creates a jQuery function for each button that assigns it a click function, calling playPiece() and passing through information.
+Creates data point, inserts data into "folders" inside. It changes the class of the data point depending on if it's a harpsichord, piano, or editor. _Note that in the future this "styling" was meant to by dynamic and not hard-coded like this_
 
+The if-statement makes it so if the input variable _OnOff_ is Off for that datapoint, then it skips out on the next chunk of programming and is styled as a "blackDot". It skips this.play, this.autoEnable, and this.fX.
+
+**this.play**
+Creates a function for this specific element (that's linked between the album button and datapoint) so that when the button is clicked, the function playPiece is called with that specific URL for the audio file.
+
+**this.autoEnable**
+Assigns a click function to the specific element so that everytime it's clicked, the variable menuPERFORMER is changed to the performers assigned classname (eg it becomes "cTureck").
+
+**this.fX**
+Adds click and hover effects that are linked between the specific element (so that if you hover or click either the data point or album button, both intrinsically linked elements show the effects. The if statement for iOS `if ( /iPhone|iPad|iPod/i.test(navigator.userAgent) )` removes the hover effect under iOS devices because of the stupid way Apple handles clicking... They make it so that if there is a hover effect present, tapping on the element once shows that hover effect, and tapping twice finally clicks.
+
+Note that this is where the if OnOff statement ends. The name of this object is added into a list_of_files that will be iterated on later to do all this magic.
+
+**this.toolTIPS**
+This adds in the data into a tooltip within the datapoint (it was appended in _this.dataInitialization_) and creates a hover effect so that it shows up.
+***
+### Scatterplot Data
+Similar to the audioFile prototype, this takes in data and creates hover, click effects, and tooltips. The main difference is that clicking a point here changes the menu variables. Also, since these points do not move, they can be placed within here.
