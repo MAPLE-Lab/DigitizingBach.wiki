@@ -13,13 +13,13 @@ The CSS and JS files are split into pieces purely for organization.
 
 ## Javascript
 1. Initial Setup
-  * **I-pre**
-  * **I**
+  * **I-pre** - All initial properties and variable declaration.
+  * **I** - The crux of the applet. Outlines prototypes that automatically build for whatever data is put in.
 2. Data Injection
-  * **II-Pieces**
-  * **II-Scores**
+  * **II-Pieces** - Stores object declarations for all the data using prototypes
+  * **II-Scores** - Stores object declarations for all the pieces (to grab score images)
 3. Controls and Functionality
-  * **III**
+  * **III** - Codes all other functionality in the applet
 4. Final Settings
-  * **IV-Hotkeys**
-  * **IV-Init**
+  * **IV-Hotkeys** - Hotkeys for easy-usage
+  * **IV-Init** - Initializing settings to change appearance according to different app "modes"
