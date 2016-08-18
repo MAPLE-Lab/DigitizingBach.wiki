@@ -1,3 +1,13 @@
 [Home](https://github.com/MAPLE-Lab/DigitizingBach/wiki)
 
 [About the Project](https://github.com/MAPLE-Lab/DigitizingBach/wiki/About-the-Emotional-Piano-Project)
+
+[Live Applet](https://maplelab.net/bachtempi/)
+
+[Change Settings](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Changing-the-App's-overall-settings)
+
+Code Details
+  * [Structure Prototypes](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Structure-Prototypes)
+  * [File Hierarchy](https://github.com/MAPLE-Lab/DigitizingBach/wiki/File-Structure)
+  * [Dynamic Plot](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Dynamic-Plot)
+  * [Playing Audio Files](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Playing-Audio-Files)
