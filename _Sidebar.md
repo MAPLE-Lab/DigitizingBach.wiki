@@ -2,7 +2,7 @@
 
 [About the Project](https://github.com/MAPLE-Lab/DigitizingBach/wiki/About-the-Emotional-Piano-Project)
 
-[********Live Applet********](https://maplelab.net/bachtempi/)
+[**Live Applet**](https://maplelab.net/bachtempi/)
 
 [Change Settings](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Changing-the-App's-overall-settings)
 
