@@ -1,8 +1,8 @@
 This app has four different possible mode configurations.
-* **bacheditorMODE **- only Editors
-* **bachperformerMODE **- only Performers
-* **mainMODE **- Everything, no audio playback
-* **allMODE **- Everything + Audio playback, album buttons
+* **bacheditorMODE** - only Editors
+* **bachperformerMODE** - only Performers
+* **mainMODE** - Everything, no audio playback
+* **allMODE** - Everything + Audio playback, album buttons
 
 These settings have influence throughout different aspects of the applet.
 
