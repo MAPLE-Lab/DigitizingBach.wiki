@@ -28,4 +28,16 @@ Uses HTML Canvas to create the Attack axis image for that specific score. This i
 
 **this.insertTAxis**
 Same as insertAAxis, uses HTML Canvas to create the Attack axis image for that specific score. This is the axis on the right-hand side. A separate one for each piece is necessary because the axis is scaled differently for each piece (depending on the input variable _attackMULT_). This also allows the axis to only go as high as it is needed.
+***
+### Performer and Editor Data
+This prototypes purpose is to take the data called upon and inject it into the applet, creating a lot of HTML and defining a lot of javascript functionality. The first chunk is spent defining variables that will later be used for ID's and Classes.
+
+**this.name**
+Builds naming system of the form "Bach_WTC1_Tureck_Prelude_11_Minor". This is used to call on this object later, grab the audio file, and more.
+
+**this.initialize**
+Creates the actual button and assigns it it's default classes in it's specified 'spot'.
+
+**this.dataInitialize**
+Creates a jQuery function for each button that assigns it a click function, calling playPiece() and passing through information.
 
