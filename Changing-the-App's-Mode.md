@@ -1,3 +1,4 @@
+# appMODE
 This app has four different possible mode configurations.
 * **bacheditorMODE** - only Editors
 * **bachperformerMODE** - only Performers
@@ -8,6 +9,7 @@ These settings have influence throughout different aspects of the applet.
 
 This variable is actually set within the HTML, making it easy to get to. Early on in the HTML, about line 37, should be a line that reads "var appMODE = ___". You can change the variable to one of the four modes listed above.
 
+# urlPrefix
 The line just below this is **urlPrefix**. When hosting the files online, all the URLS that are auto generated (everything except for the CSS and JS files listed in the HTML) build within this URL. Within this directory, it will expect to find files under bachWTC1.
 
 The file hierarchy goes like this:
