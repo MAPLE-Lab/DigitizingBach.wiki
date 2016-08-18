@@ -13,13 +13,13 @@ The CSS and JS files are split into pieces purely for organization.
 
 ## Javascript
 1. Initial Setup
-⋅⋅* **I-pre**
-⋅⋅* **I**
+  * **I-pre**
+  * **I**
 2. Data Injection
-⋅⋅* **II-Pieces**
-⋅⋅* **II-Scores**
+  * **II-Pieces**
+  * **II-Scores**
 3. Controls and Functionality
-⋅⋅* **III**
+  * **III**
 4. Final Settings
-⋅⋅* **IV-Hotkeys**
-⋅⋅* **IV-Init**
+  * **IV-Hotkeys**
+  * **IV-Init**
