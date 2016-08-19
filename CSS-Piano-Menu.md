@@ -5,7 +5,7 @@ The #regularKeyboard is essentially a table and the white keys (using the class 
 You can see the keyboard alone in action here:
 [https://jsfiddle.net/dragnerz/vsuLraLx/](https://jsfiddle.net/dragnerz/vsuLraLx/)
 
-Note that this is just the keyboard, not the functionality. However, you can easily extend this keyboard for more keys as well as add hover and click effects using jQuery, as was done in the applet.
+_Note that this is just the keyboard, not the functionality. However, you can easily extend this keyboard for more keys as well as add hover and click effects using jQuery, as was done in the applet._
 
 Here is the code that makes it work:
 
