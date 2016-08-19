@@ -7,6 +7,8 @@ You can see the keyboard alone in action here:
 
 _Note that this is just the keyboard, not the functionality. However, you can easily extend this keyboard for more keys as well as add hover and click effects using jQuery, as was done in the applet._
 
+_If adding more keys, you might need to tweak the width/placement of black keys_
+
 Here is the code that makes it work:
 
 **HTML:**
