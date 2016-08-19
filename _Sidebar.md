@@ -6,6 +6,8 @@
 
 [Change Settings](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Changing-the-App's-overall-settings)
 
+[Hotkeys and Controls](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Hotkeys-and-Controls)
+
 Code Details
   * [File Breakdown](https://github.com/MAPLE-Lab/DigitizingBach/wiki/File-Breakdown)
   * [Structure Prototypes](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Structure-Prototypes)
