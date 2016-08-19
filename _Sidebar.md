@@ -7,8 +7,8 @@
 [Change Settings](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Changing-the-App's-overall-settings)
 
 Code Details
+  * [File Breakdown](https://github.com/MAPLE-Lab/DigitizingBach/wiki/File-Breakdown)
   * [Structure Prototypes](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Structure-Prototypes)
-  * [File Hierarchy](https://github.com/MAPLE-Lab/DigitizingBach/wiki/File-Structure)
   * [CSS Piano](https://github.com/MAPLE-Lab/DigitizingBach/wiki/CSS-Piano-Menu)
   * [Dynamic Plot](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Dynamic-Plot)
   * [Playing Audio Files](https://github.com/MAPLE-Lab/DigitizingBach/wiki/Playing-Audio-Files)
