@@ -73,4 +73,4 @@ Here is the code that makes it work:
 }
 ```
 
-_Note: it seems that the pianokey.css file has extra junk that isn't used anymore. Also the background is slightly grayer in the actual file as if no data file is put within a menu item, that item stays grayed out_
+_Note: It seems that the pianokey.css file has extra junk that isn't used anymore that is not included here. Also the background is slightly grayer in the actual file as if no data file is put within a menu item, that item stays grayed out_
