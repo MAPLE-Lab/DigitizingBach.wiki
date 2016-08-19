@@ -2,6 +2,11 @@ The Keyboard is made in CSS and HTML. It is all created in div elements, and sty
 
 The #regularKeyboard is essentially a table and the white keys (using the class .key) fill it inside with equal width. Where a black key should go is a div with the class .innerkey. Within this div is the black key, allowing it to be positioned on top of the keyboard, not taking any space between two white keys, but still be placed and moved dynamically.
 
+You can see the keyboard alone in action here:
+[https://jsfiddle.net/dragnerz/vsuLraLx/](https://jsfiddle.net/dragnerz/vsuLraLx/)
+
+Note that this is just the keyboard, not the functionality. However, you can easily extend this keyboard for more keys as well as add hover and click effects using jQuery, as was done in the applet.
+
 Here is the code that makes it work:
 
 **HTML:**
